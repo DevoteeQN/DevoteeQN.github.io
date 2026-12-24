@@ -24,9 +24,36 @@ I am particularly interested in learning robust and efficient representations th
 
 
 # 🔥 News
+- *2026.11*: 📄 Our preprint **Reconstructing Gene Expression Fields from Histology** is now available on arXiv.
 - *2026.01*: 🎉 Our paper **Hystar: Hypernetwork-Driven Style-Adaptive Retrieval via Dynamic SVD Modulation** was accepted to ICLR 2026.
 
 # 📝 Publications 
+
+<div class='paper-box'>
+<div class='paper-box-image'>
+<div>
+<div class="badge">arXiv 2026</div>
+<img src='images/carta.png' alt="Carta framework" width="100%">
+</div>
+</div>
+
+<div class='paper-box-text' markdown="1">
+
+[Reconstructing Gene Expression Fields from Histology](https://arxiv.org/abs/2611.36376)
+
+**Yujia Cai**, Qin Ren, Aosong Feng, Lixuan Guo, Yuxin Li, Bo Chen, Chenyu You
+
+Preprint, 2026
+
+🔗 [**Paper**](https://arxiv.org/abs/2611.36376)
+
+- We formulate spatial gene expression prediction as a morphology-conditioned field reconstruction task on irregular assay coordinates. We propose a coordinate-aware coarse-to-fine framework that estimates regional gene expression patterns and progressively refines predictions at individual spatial locations. The framework further integrates conditional optimal transport constraints with pointwise regression to improve expression distribution alignment across spatial scales.
+
+</div>
+</div>
+
+
+
 <div class='paper-box'>
 <div class='paper-box-image'>
 <div>
@@ -55,6 +82,10 @@ improvements in cross-style retrieval and zero-shot classification.
 
 </div>
 </div>
+
+
+
+
 
 <!--
 - [Hystar: Hypernetwork-Driven Style-Adaptive Retrieval via Dynamic SVD Modulation](https://openreview.net/forum?id=tiWCvwi4b8), ICLR, 2026

@@ -104,6 +104,7 @@ improvements in cross-style retrieval and zero-shot classification.
 
 - Journal Reviewer, *Pattern Recognition*.
 - Journal Reviewer, *IEEE Transactions on Neural Networks and Learning Systems*.
+- Conference Reviewer, *Winter Conference on Applications of Computer Vision (WACV) 2027*.
 
 <!--  
 # 💬 Invited Talks
@@ -112,5 +113,6 @@ improvements in cross-style retrieval and zero-shot classification.
 -->
 
 # 💻 Internships
-- *Oct 2024 – Present*, Research Intern, OPTIC Lab, Xidian University, China.
+- *Oct 2024 – Mar 2026*, Research Intern, OPTIC Lab, Xidian University, China.
 - *Oct 2025 – Present*, Research Intern, Stony Brook University, USA.
+- *Mar 2026 – Jun 2026*, Research Intern, ReThink Lab, Shanghai Jiao Tong University, China.

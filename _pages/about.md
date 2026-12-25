@@ -98,7 +98,7 @@ improvements in cross-style retrieval and zero-shot classification.
 -->
 
 # 📖 Educations
-- *2023.09 – Present*, B.S. in Computer Science, National Top-Notch Student Training Program 2.0 in Basic Disciplines, Xidian University, Xi’an, China. Expected Jun. 2027.
+- *2023.09 – Present*, B.S. in Computer Science, National Top Talent Training Program in Basic Disciplines 2.0, Xidian University, Xi’an, China. Expected Jun. 2027.
 
 # 📝 Academic Service
 
